@@ -1,0 +1,1001 @@
+hostname,ip,os,ram_gb,department,role
+laptop-68.bailey-holmes.org,71.255.212.110,Windows Server 2019,32,Operaciones,Web Server
+db-55.walker.com,157.145.87.227,Ubuntu 22.04,8,Finanzas,Web Server
+laptop-92.carpenter.info,72.131.3.207,Debian 11,4,RRHH,Web Server
+email-17.neal.com,106.114.86.201,Windows Server 2022,8,IT,Backup
+laptop-80.smith.com,215.158.222.191,Debian 11,4,IT,Backup
+web-48.bowers-luna.org,64.222.79.93,Windows Server 2022,32,Marketing,Backup
+srv-19.perez.org,126.194.130.0,CentOS 7,16,Operaciones,File Server
+db-65.randall-bennett.com,157.160.119.247,Windows Server 2022,8,Finanzas,Backup
+web-64.jones-baxter.net,11.51.112.5,Ubuntu 22.04,32,Seguridad,Backup
+desktop-81.chavez-logan.com,131.128.205.80,Windows Server 2022,4,Finanzas,Monitoring
+laptop-83.hayes.org,188.53.118.251,Debian 11,32,Seguridad,Monitoring
+laptop-78.hopkins-navarro.com,59.102.235.110,Windows Server 2022,16,IT,File Server
+laptop-20.johnson-white.com,105.11.110.131,Debian 11,32,Seguridad,Database
+web-41.jones.biz,103.130.233.185,Debian 11,16,Finanzas,Database
+desktop-37.bennett.net,9.72.196.241,Windows Server 2019,2,Seguridad,Database
+lt-32.porter.biz,8.218.202.163,Windows Server 2019,32,Seguridad,Backup
+lt-75.hayes-calderon.com,76.32.51.152,Windows Server 2019,8,IT,Database
+web-23.moore.com,159.109.186.6,CentOS 7,32,Operaciones,Monitoring
+laptop-50.martinez.com,178.180.236.143,Debian 11,16,Seguridad,File Server
+laptop-40.mendoza.info,104.90.139.10,Windows Server 2019,32,IT,Monitoring
+srv-19.hill.net,47.157.104.168,Ubuntu 22.04,16,Operaciones,Database
+email-38.morris-bell.com,102.90.111.8,Windows Server 2022,16,IT,Mail Server
+laptop-22.lee.biz,100.12.255.13,Debian 11,32,IT,Backup
+srv-82.preston.com,151.66.201.116,Debian 11,32,Marketing,Web Server
+web-77.sanchez.org,16.222.87.242,Ubuntu 22.04,32,Marketing,Web Server
+email-07.ramos.net,170.149.222.218,CentOS 7,4,Seguridad,Backup
+web-99.williams.com,37.11.104.214,Debian 11,16,Operaciones,Monitoring
+lt-89.peterson.info,71.1.41.172,Debian 11,16,Marketing,Mail Server
+laptop-38.conrad.org,175.59.159.145,Windows Server 2019,8,Operaciones,Web Server
+lt-43.mckinney.com,116.250.148.132,Ubuntu 22.04,4,Finanzas,Mail Server
+db-87.carrillo-thompson.com,68.1.159.125,Windows Server 2019,16,RRHH,File Server
+db-28.herman-nelson.org,142.139.66.241,Windows Server 2019,4,Finanzas,File Server
+lt-52.powell-malone.info,211.3.201.151,Windows Server 2022,8,IT,Mail Server
+email-77.weiss-brown.com,161.72.124.229,Debian 11,32,Marketing,Web Server
+email-50.robinson.com,57.148.91.159,CentOS 7,4,Marketing,Backup
+db-17.johnson-james.info,162.50.55.153,Ubuntu 22.04,2,Seguridad,Database
+desktop-01.hooper.com,116.110.144.229,CentOS 7,16,Marketing,File Server
+web-55.stewart.net,164.173.83.154,Windows Server 2022,4,Marketing,Backup
+web-97.martinez.com,38.247.219.90,Debian 11,2,Marketing,Database
+laptop-05.foster.com,109.62.2.208,CentOS 7,2,Marketing,Monitoring
+email-27.joyce-rogers.com,117.27.184.102,CentOS 7,16,Seguridad,Database
+lt-63.grimes.com,69.213.175.80,Windows Server 2019,16,RRHH,File Server
+desktop-74.cook.com,76.125.232.178,Windows Server 2022,16,RRHH,Backup
+lt-64.spencer-barron.com,135.18.189.235,Windows Server 2019,32,Finanzas,Monitoring
+email-46.berry-gonzales.com,47.148.83.145,Windows Server 2019,2,Finanzas,Mail Server
+db-06.estrada.org,56.124.109.162,Windows Server 2022,32,Marketing,Monitoring
+email-18.vincent.com,89.49.188.139,Debian 11,16,RRHH,File Server
+db-83.jones.com,29.121.50.219,Debian 11,32,IT,Database
+lt-48.tanner.info,2.106.98.168,CentOS 7,2,Finanzas,Mail Server
+desktop-85.bradley.com,131.253.148.68,Debian 11,2,Operaciones,Monitoring
+lt-99.johnson.info,205.120.195.49,Windows Server 2022,16,IT,Backup
+email-65.arias-sullivan.info,121.164.137.184,CentOS 7,4,Operaciones,Backup
+db-62.robertson.biz,27.187.112.130,Ubuntu 22.04,16,IT,Backup
+lt-23.miller.com,118.122.231.90,Debian 11,16,IT,Backup
+db-41.edwards.biz,4.89.249.34,Windows Server 2019,32,Marketing,File Server
+srv-61.franklin.com,154.147.22.27,Windows Server 2019,16,IT,Database
+db-03.walsh.com,17.104.221.23,Ubuntu 22.04,16,Marketing,Database
+desktop-34.stewart-marks.com,96.236.114.41,Windows Server 2022,2,Seguridad,Backup
+lt-00.smith.net,62.101.32.13,Windows Server 2022,2,Marketing,Web Server
+srv-91.allen.com,180.23.84.68,Ubuntu 22.04,16,IT,File Server
+db-53.black-richardson.com,197.209.205.158,Windows Server 2019,16,RRHH,Backup
+db-24.lyons.info,88.161.186.206,Windows Server 2022,32,Seguridad,Web Server
+lt-64.boyd.com,161.78.96.234,Windows Server 2022,2,Seguridad,File Server
+db-68.wilson.com,147.174.105.107,Windows Server 2022,2,Finanzas,Monitoring
+email-48.schultz.info,138.228.228.228,Ubuntu 22.04,8,Finanzas,Database
+desktop-33.patterson.com,52.244.205.204,CentOS 7,2,Seguridad,Database
+db-39.yoder.com,171.253.200.131,Ubuntu 22.04,16,Operaciones,File Server
+srv-67.lopez.com,15.152.188.198,Windows Server 2019,16,IT,Database
+srv-03.zuniga-gaines.com,189.15.72.174,Debian 11,8,RRHH,File Server
+db-85.sparks-carter.com,183.55.30.240,Windows Server 2022,4,IT,Backup
+laptop-98.thomas-brennan.com,72.246.131.223,Ubuntu 22.04,16,IT,Backup
+web-75.padilla-koch.com,108.119.217.27,Ubuntu 22.04,2,Marketing,Database
+email-34.williams.com,68.152.164.87,Debian 11,2,IT,Backup
+lt-13.thornton.biz,172.140.89.189,Windows Server 2022,16,RRHH,Database
+web-94.hill.com,223.91.148.105,Ubuntu 22.04,32,Operaciones,Backup
+laptop-23.williams-white.com,220.85.81.22,Ubuntu 22.04,2,IT,Backup
+desktop-24.smith-wilson.org,135.174.38.204,Ubuntu 22.04,4,Marketing,Monitoring
+desktop-62.houston-bell.com,57.19.49.106,Debian 11,2,RRHH,Mail Server
+desktop-87.hughes.info,132.250.241.71,CentOS 7,2,Finanzas,Web Server
+srv-17.dawson.com,19.232.89.238,Windows Server 2019,8,Finanzas,Web Server
+laptop-26.medina.com,105.244.27.5,Windows Server 2022,4,Seguridad,Mail Server
+web-98.diaz.com,95.234.94.134,Windows Server 2019,16,Operaciones,Mail Server
+srv-59.roth.com,221.26.153.67,Debian 11,8,IT,Database
+db-46.hicks.com,174.47.217.28,Ubuntu 22.04,2,Finanzas,Monitoring
+laptop-27.castillo-peterson.net,88.74.123.209,Debian 11,4,Operaciones,Web Server
+desktop-79.jacobson-smith.com,81.148.131.83,Debian 11,16,Seguridad,Web Server
+email-09.williamson.com,50.136.21.113,Ubuntu 22.04,16,IT,Mail Server
+desktop-88.shepherd-hall.com,11.134.105.45,Ubuntu 22.04,8,Operaciones,File Server
+lt-39.bryan.com,94.152.203.38,Ubuntu 22.04,32,Marketing,Mail Server
+email-49.white-santos.com,223.236.156.66,CentOS 7,32,Finanzas,File Server
+email-90.doyle.info,67.39.247.182,Windows Server 2022,2,IT,Mail Server
+lt-12.johnson-rhodes.info,68.109.213.19,Windows Server 2022,2,Operaciones,Monitoring
+db-75.roy-curry.com,186.133.229.4,Ubuntu 22.04,8,Finanzas,Mail Server
+laptop-28.norman-choi.com,74.245.119.79,Debian 11,8,Operaciones,Backup
+lt-70.bennett.com,125.71.240.108,Ubuntu 22.04,16,RRHH,Monitoring
+db-11.parker.com,170.27.54.206,Windows Server 2019,32,IT,Backup
+lt-54.boyd.com,116.143.178.138,CentOS 7,8,RRHH,Web Server
+lt-22.mcbride.com,60.200.174.33,Windows Server 2022,16,IT,Monitoring
+lt-26.mitchell.com,91.55.220.107,Debian 11,32,RRHH,Mail Server
+db-83.richardson.com,204.153.209.193,Windows Server 2019,16,Operaciones,Monitoring
+email-27.hayes.biz,62.62.228.128,CentOS 7,32,IT,Monitoring
+db-80.simon.net,128.7.99.207,CentOS 7,2,Marketing,Monitoring
+lt-07.adkins-lewis.com,58.66.94.192,CentOS 7,32,Seguridad,Web Server
+email-61.ramirez.info,195.150.118.10,Windows Server 2019,2,IT,Database
+web-68.hicks.com,87.161.27.64,Windows Server 2022,32,RRHH,Database
+db-91.hodge.com,9.250.172.27,Windows Server 2019,16,Marketing,Database
+srv-22.joyce.info,214.6.53.105,Windows Server 2019,2,Finanzas,Database
+email-63.brown.com,93.65.253.89,Windows Server 2022,2,Marketing,Web Server
+email-09.harris.com,141.100.20.132,Windows Server 2019,16,RRHH,File Server
+lt-42.pena.net,178.120.32.117,Ubuntu 22.04,4,IT,Database
+laptop-45.parsons.com,78.34.28.150,CentOS 7,32,Finanzas,File Server
+web-98.smith.com,87.85.39.9,Ubuntu 22.04,2,RRHH,File Server
+web-85.dorsey.com,56.77.57.152,Windows Server 2019,16,Marketing,Mail Server
+email-99.kerr-barnes.com,102.177.245.179,CentOS 7,2,Operaciones,File Server
+email-68.rodriguez.com,143.212.139.55,Windows Server 2019,32,Finanzas,Web Server
+lt-05.stevens.com,133.188.24.27,Debian 11,8,RRHH,Web Server
+srv-55.murray.com,207.254.226.255,CentOS 7,32,Marketing,File Server
+web-82.williams.com,108.190.10.23,Debian 11,16,Marketing,Monitoring
+email-17.smith-young.com,173.64.127.225,Windows Server 2022,32,IT,Database
+srv-94.barnes.net,73.0.23.177,Debian 11,32,RRHH,Database
+db-96.perez.com,77.137.108.136,Ubuntu 22.04,4,RRHH,Backup
+db-49.gonzalez-gross.com,103.107.230.254,Windows Server 2022,4,Finanzas,Mail Server
+lt-87.wilson-warner.info,220.0.196.93,Debian 11,2,Seguridad,Web Server
+db-18.thompson-jones.com,55.9.17.215,Windows Server 2019,8,Finanzas,Mail Server
+email-39.guerra-gomez.com,104.13.239.156,Debian 11,16,Finanzas,Database
+email-00.coleman-king.com,11.180.236.204,Windows Server 2022,4,IT,Web Server
+db-54.cruz.info,219.81.34.105,Ubuntu 22.04,2,IT,Web Server
+lt-27.williams.com,216.250.99.19,Ubuntu 22.04,2,IT,Backup
+laptop-93.preston.com,173.114.216.155,CentOS 7,2,RRHH,Web Server
+srv-40.grant.org,87.159.82.223,Windows Server 2019,4,Seguridad,Web Server
+email-60.marshall-burton.com,72.89.168.158,Debian 11,16,Operaciones,Web Server
+web-22.anderson.biz,98.133.90.15,CentOS 7,4,Marketing,File Server
+laptop-11.stout-hall.com,13.246.129.150,CentOS 7,4,Operaciones,File Server
+srv-21.thomas-alvarez.net,124.251.73.169,Ubuntu 22.04,16,IT,Mail Server
+lt-71.anderson.com,32.208.237.167,Ubuntu 22.04,16,IT,Backup
+srv-40.nunez-johnson.com,85.96.232.255,Debian 11,32,RRHH,Database
+desktop-17.simpson-anderson.com,149.107.46.0,Windows Server 2022,16,IT,Backup
+email-20.johnson.com,11.54.207.132,Windows Server 2022,16,IT,Web Server
+email-26.terry.net,217.178.40.242,Windows Server 2019,16,Marketing,Web Server
+laptop-60.norton.com,197.250.200.54,Ubuntu 22.04,16,IT,Mail Server
+desktop-97.medina.net,198.70.124.146,Windows Server 2019,2,Marketing,Backup
+laptop-93.martin.biz,78.171.94.126,Windows Server 2022,4,Operaciones,Backup
+laptop-94.scott.net,87.58.144.220,Debian 11,8,Marketing,Backup
+db-93.mckinney-koch.net,210.138.177.212,Windows Server 2022,4,IT,Database
+lt-34.combs-davenport.com,167.17.211.245,Windows Server 2019,8,Operaciones,Backup
+desktop-79.knight.org,3.69.87.7,Windows Server 2019,16,Operaciones,File Server
+db-72.burton.com,138.67.177.216,Windows Server 2019,4,Seguridad,Database
+db-97.taylor.com,76.78.127.190,Debian 11,4,Marketing,File Server
+db-56.davis.com,102.48.231.243,Ubuntu 22.04,32,Marketing,File Server
+db-62.smith.com,160.101.238.108,Debian 11,32,Seguridad,Mail Server
+laptop-28.hall.net,96.191.202.91,CentOS 7,8,Seguridad,Monitoring
+email-01.roach.com,214.88.225.115,Ubuntu 22.04,32,IT,Backup
+web-38.jackson.org,174.48.85.134,Ubuntu 22.04,32,Operaciones,Database
+db-01.foley.biz,76.74.168.163,CentOS 7,4,Finanzas,File Server
+srv-19.mcintyre.biz,104.160.121.44,Windows Server 2019,8,IT,Database
+email-32.krueger.net,212.62.4.251,Windows Server 2019,32,Marketing,Mail Server
+srv-06.carroll.biz,94.240.233.251,Debian 11,2,Marketing,Mail Server
+db-06.mckenzie.com,2.101.102.212,CentOS 7,4,Finanzas,Database
+desktop-61.pittman.net,222.0.97.153,Ubuntu 22.04,16,Operaciones,Monitoring
+db-50.matthews.com,59.43.158.32,Ubuntu 22.04,16,Seguridad,Monitoring
+laptop-71.townsend.net,52.83.63.199,Debian 11,8,Seguridad,File Server
+db-88.castillo.com,69.107.114.113,Ubuntu 22.04,16,IT,Monitoring
+srv-51.reyes.com,83.55.122.82,Ubuntu 22.04,32,Operaciones,Backup
+web-45.williams.info,63.10.204.70,Debian 11,4,Finanzas,Mail Server
+laptop-94.carter.net,94.249.40.113,Windows Server 2019,2,Finanzas,Mail Server
+desktop-78.lee.com,160.143.177.206,Windows Server 2022,2,Operaciones,File Server
+db-31.jackson-reyes.com,92.181.25.46,Ubuntu 22.04,4,Seguridad,Database
+lt-10.harrison.com,87.51.20.180,Windows Server 2019,4,Finanzas,Database
+web-80.king.net,143.109.85.242,Debian 11,2,RRHH,Web Server
+email-63.shaw.org,114.225.212.137,Debian 11,32,Finanzas,Mail Server
+laptop-70.prince.com,62.186.71.29,Ubuntu 22.04,16,IT,Database
+db-58.lawson-robinson.com,142.87.89.143,CentOS 7,16,Marketing,Backup
+lt-80.anderson-harris.net,47.45.145.40,Windows Server 2022,8,IT,File Server
+srv-79.barrera.info,81.213.160.205,Windows Server 2019,32,RRHH,Mail Server
+laptop-20.anderson-bennett.net,203.194.221.24,Windows Server 2022,2,Operaciones,File Server
+web-64.wallace-bailey.com,143.146.84.157,Debian 11,8,Marketing,Backup
+email-88.mason-valencia.com,22.82.3.139,Windows Server 2022,2,Operaciones,File Server
+email-52.morris-allen.com,197.0.134.49,CentOS 7,32,RRHH,Web Server
+laptop-26.arroyo.com,220.154.163.67,Windows Server 2019,4,RRHH,Monitoring
+laptop-70.garcia-austin.com,208.90.89.157,Ubuntu 22.04,32,Seguridad,Web Server
+lt-92.martin.com,66.123.137.238,Windows Server 2019,16,Seguridad,Mail Server
+desktop-11.lambert-butler.biz,35.192.105.18,Windows Server 2019,32,Seguridad,File Server
+desktop-02.olson.com,28.181.73.240,CentOS 7,8,Finanzas,Web Server
+desktop-23.gonzalez-garcia.biz,108.90.207.23,Windows Server 2022,2,RRHH,Monitoring
+web-65.sweeney-walters.com,221.15.65.208,CentOS 7,8,Marketing,File Server
+db-23.wilson-gibson.com,93.92.211.153,Ubuntu 22.04,4,RRHH,Web Server
+desktop-14.bryant.org,220.193.87.149,Windows Server 2022,4,IT,Monitoring
+web-91.burgess.com,156.130.29.227,Ubuntu 22.04,8,Seguridad,Backup
+lt-98.thompson-oneill.com,66.122.212.182,Ubuntu 22.04,32,Marketing,Monitoring
+srv-48.esparza-leach.info,28.104.182.175,Windows Server 2022,8,RRHH,Monitoring
+web-02.thompson.com,201.29.59.99,Ubuntu 22.04,32,Finanzas,Backup
+srv-03.gonzalez-bullock.info,106.29.26.95,Windows Server 2022,8,RRHH,Database
+lt-05.erickson-shaw.com,205.211.180.62,CentOS 7,4,Finanzas,Monitoring
+desktop-33.castro-hoffman.com,111.134.144.172,Debian 11,2,Marketing,Database
+email-15.dunn.net,139.158.70.115,Debian 11,8,Operaciones,Monitoring
+laptop-88.jones.net,212.161.58.237,Ubuntu 22.04,2,Finanzas,Monitoring
+db-93.levine.biz,41.226.52.42,CentOS 7,4,Operaciones,Database
+lt-25.leach.com,191.207.131.134,Debian 11,2,Operaciones,Monitoring
+desktop-68.harris-haynes.com,148.148.50.74,Windows Server 2022,32,Marketing,Backup
+db-68.gardner.com,138.229.7.210,Windows Server 2019,4,Marketing,File Server
+laptop-77.rodriguez.com,73.6.108.20,Windows Server 2022,16,IT,Mail Server
+db-50.wheeler.com,139.176.31.135,CentOS 7,32,Seguridad,File Server
+desktop-21.moses.com,62.34.133.158,Windows Server 2022,8,Seguridad,File Server
+srv-36.stuart.com,211.244.146.17,Ubuntu 22.04,2,IT,Monitoring
+desktop-30.perez-delgado.com,11.132.102.35,Windows Server 2022,2,Operaciones,Backup
+laptop-06.johnson-moore.com,157.47.216.228,Ubuntu 22.04,32,Finanzas,Monitoring
+lt-06.white.org,6.230.82.183,Debian 11,2,Operaciones,Web Server
+laptop-90.koch.com,135.69.235.195,CentOS 7,4,Marketing,Backup
+desktop-17.johnson.com,15.34.7.166,CentOS 7,4,Finanzas,Monitoring
+db-63.weber.com,172.35.226.141,Debian 11,8,Seguridad,Database
+desktop-38.patel.org,189.188.6.225,Debian 11,32,IT,File Server
+lt-05.valdez-turner.net,182.129.132.132,Debian 11,2,Finanzas,Mail Server
+lt-09.anderson.com,37.24.123.79,Debian 11,16,Finanzas,Monitoring
+laptop-44.cox-tucker.org,215.37.202.254,Ubuntu 22.04,2,Seguridad,Mail Server
+db-89.martinez-kennedy.com,12.166.149.86,Windows Server 2019,8,Operaciones,Monitoring
+lt-27.peters.com,37.31.12.87,Debian 11,2,Finanzas,Mail Server
+web-61.white.com,162.165.67.241,CentOS 7,2,RRHH,Backup
+laptop-38.keith-larsen.com,187.7.215.154,Ubuntu 22.04,4,Marketing,Database
+desktop-81.rojas.net,75.28.190.207,Debian 11,4,IT,Backup
+srv-31.ramos.com,112.63.69.139,CentOS 7,32,Operaciones,Backup
+desktop-90.brown.com,41.204.5.209,Windows Server 2022,32,RRHH,Web Server
+laptop-77.cooper-pham.info,148.104.160.8,Ubuntu 22.04,32,Finanzas,Mail Server
+email-80.rodriguez.com,22.112.46.21,Windows Server 2022,8,Marketing,Backup
+web-68.hayes.com,149.94.11.239,Debian 11,4,Finanzas,File Server
+db-68.allen.biz,69.74.166.106,CentOS 7,2,Marketing,Backup
+db-47.rodriguez.com,143.174.0.124,Debian 11,16,Seguridad,Backup
+laptop-84.parker-thomas.com,70.204.33.216,Ubuntu 22.04,8,IT,Mail Server
+web-15.rasmussen.com,21.104.43.24,Windows Server 2019,32,IT,File Server
+lt-26.calderon-carter.com,176.173.110.18,Windows Server 2019,16,Seguridad,Backup
+laptop-63.mooney.biz,170.114.55.125,Ubuntu 22.04,32,IT,Mail Server
+desktop-09.duffy.info,139.177.18.104,Ubuntu 22.04,4,Marketing,Web Server
+desktop-72.jones-garrison.com,222.72.66.250,Windows Server 2022,4,Operaciones,Backup
+laptop-62.kennedy-english.net,1.240.122.203,Windows Server 2022,2,IT,Mail Server
+laptop-96.pierce-bell.biz,169.108.211.237,Windows Server 2022,2,Operaciones,Web Server
+db-76.johnson.com,4.128.170.200,CentOS 7,32,Seguridad,File Server
+web-19.zuniga-scott.com,171.51.22.166,Windows Server 2019,2,Marketing,Web Server
+lt-19.barron-hodges.com,115.49.45.54,Ubuntu 22.04,4,Marketing,Web Server
+srv-22.erickson.info,97.191.35.113,Ubuntu 22.04,4,Finanzas,Database
+lt-05.michael.org,173.231.255.158,CentOS 7,16,Marketing,Web Server
+desktop-14.huber.com,66.109.182.211,CentOS 7,16,Finanzas,Monitoring
+lt-74.ferrell-contreras.com,121.16.156.113,Windows Server 2019,2,IT,File Server
+web-82.roberts.com,63.24.53.52,Windows Server 2019,4,Seguridad,Backup
+web-47.erickson-phillips.com,43.66.104.114,Ubuntu 22.04,2,Finanzas,Monitoring
+db-07.todd.com,92.129.156.83,CentOS 7,8,IT,Web Server
+srv-51.rivera-vasquez.org,149.16.29.53,CentOS 7,2,RRHH,Database
+srv-14.williams.com,142.24.102.161,CentOS 7,2,Finanzas,Database
+email-93.lin.com,183.11.136.107,CentOS 7,16,Seguridad,File Server
+lt-36.bishop.com,21.75.150.221,Ubuntu 22.04,16,Operaciones,Web Server
+db-33.walker.biz,148.185.53.188,CentOS 7,2,Marketing,File Server
+web-25.villarreal.com,108.40.15.63,Windows Server 2022,32,Operaciones,Backup
+lt-46.watson.com,214.168.186.110,Debian 11,8,Finanzas,Backup
+laptop-10.williams.com,160.98.238.177,Debian 11,2,Marketing,Web Server
+srv-29.parker-williams.com,79.141.130.239,Ubuntu 22.04,16,Seguridad,Web Server
+laptop-00.knox.net,173.249.249.238,Debian 11,2,IT,File Server
+web-12.griffin.org,76.83.243.212,Ubuntu 22.04,2,RRHH,Web Server
+laptop-54.johnson-lee.biz,81.69.25.101,Windows Server 2022,4,Seguridad,Backup
+web-28.lopez.com,12.112.214.235,CentOS 7,8,IT,Monitoring
+web-01.castillo-marshall.org,78.36.40.85,Ubuntu 22.04,8,Finanzas,Mail Server
+srv-51.thomas-davis.com,77.145.196.253,Debian 11,2,Finanzas,Mail Server
+lt-27.white.com,190.82.220.32,CentOS 7,16,Finanzas,Database
+desktop-99.ashley-hunt.com,206.251.51.104,Ubuntu 22.04,16,Operaciones,Mail Server
+srv-83.martinez.com,181.51.94.190,CentOS 7,2,RRHH,Mail Server
+desktop-21.soto.com,81.110.198.172,CentOS 7,8,Finanzas,Monitoring
+desktop-91.vaughn.com,172.198.138.218,Windows Server 2022,4,Finanzas,Backup
+srv-36.martin.com,52.140.231.99,CentOS 7,4,IT,Mail Server
+email-22.logan-rodriguez.com,32.48.26.81,Windows Server 2019,8,IT,Monitoring
+db-88.osborne.com,138.246.28.65,Windows Server 2019,4,Operaciones,Monitoring
+desktop-87.patterson-weaver.net,178.42.76.229,CentOS 7,32,RRHH,Backup
+lt-69.ramirez.com,50.60.228.22,Debian 11,32,Finanzas,File Server
+db-27.newman.com,168.30.190.197,Windows Server 2022,16,Finanzas,Backup
+db-74.jacobs.biz,182.151.30.117,Windows Server 2022,4,IT,Backup
+laptop-79.martin.com,223.184.29.238,Ubuntu 22.04,16,Seguridad,File Server
+laptop-99.house.net,20.29.87.1,Debian 11,16,Operaciones,Database
+web-04.gaines.com,130.111.71.214,CentOS 7,32,Operaciones,File Server
+srv-84.taylor.biz,31.47.125.119,CentOS 7,8,IT,Monitoring
+web-28.taylor-evans.com,152.161.45.85,Windows Server 2019,8,IT,Database
+srv-06.perez.com,28.213.100.120,Windows Server 2022,4,Seguridad,Database
+srv-67.perez-hancock.net,41.143.60.61,CentOS 7,4,Finanzas,Backup
+srv-79.morrow.com,145.17.183.3,Windows Server 2022,32,Seguridad,Mail Server
+email-94.thomas.net,75.167.126.217,Debian 11,8,IT,Monitoring
+web-77.martinez.info,84.48.117.0,Debian 11,32,Finanzas,Backup
+lt-76.jones.com,200.139.139.110,Ubuntu 22.04,2,Seguridad,Monitoring
+email-69.carr-schaefer.net,35.95.46.5,Debian 11,32,RRHH,Web Server
+laptop-01.herrera.info,92.176.248.112,Windows Server 2019,2,RRHH,Mail Server
+email-12.jones-sanchez.com,114.251.3.20,Debian 11,32,Marketing,Mail Server
+email-86.frederick.com,73.40.61.95,Ubuntu 22.04,2,Marketing,Monitoring
+laptop-88.bush-robinson.info,179.21.186.88,CentOS 7,32,Operaciones,Monitoring
+web-51.lopez.biz,23.112.27.227,Windows Server 2022,2,Marketing,Web Server
+srv-36.moran.com,103.168.252.160,Ubuntu 22.04,8,RRHH,Web Server
+lt-80.bradley.org,215.18.225.242,Windows Server 2019,16,Marketing,Backup
+laptop-21.nelson.info,207.193.223.53,Windows Server 2022,2,RRHH,Monitoring
+web-29.smith.com,177.29.13.18,Debian 11,32,IT,Database
+web-80.velasquez.net,156.10.176.100,Windows Server 2019,8,Operaciones,Database
+lt-22.smith-patterson.biz,40.222.59.65,Windows Server 2022,2,Operaciones,Backup
+web-66.gray-bean.info,174.147.154.122,Windows Server 2019,2,Operaciones,Mail Server
+email-27.martin.net,76.35.6.40,Windows Server 2019,16,RRHH,Database
+desktop-14.trevino.com,216.176.184.186,Windows Server 2022,2,IT,Mail Server
+desktop-01.smith.com,104.37.67.60,Debian 11,8,Finanzas,Web Server
+desktop-75.rogers.com,210.240.21.68,Ubuntu 22.04,4,Finanzas,Backup
+web-10.carter.org,3.75.251.94,Debian 11,32,Marketing,Web Server
+lt-29.steele-meyers.info,80.252.25.247,Windows Server 2019,2,Operaciones,Web Server
+desktop-18.brown.biz,5.173.118.27,Debian 11,2,Finanzas,Database
+laptop-00.white.org,106.64.55.140,Ubuntu 22.04,8,IT,Monitoring
+web-75.thompson-hall.com,6.235.2.174,CentOS 7,4,Finanzas,Backup
+email-83.jimenez.com,174.46.209.21,Ubuntu 22.04,4,RRHH,Backup
+web-49.cunningham.com,25.246.244.98,CentOS 7,8,RRHH,Web Server
+desktop-00.hill.com,206.52.59.54,Windows Server 2022,16,Operaciones,File Server
+lt-63.dunn.net,73.55.177.43,Windows Server 2019,8,IT,Monitoring
+lt-45.sims.com,219.178.160.162,Debian 11,4,RRHH,Web Server
+web-15.lopez-rodriguez.com,64.212.245.197,Debian 11,32,Seguridad,Backup
+desktop-52.mitchell-gonzalez.com,91.34.27.74,Ubuntu 22.04,32,RRHH,Database
+desktop-27.phillips.com,219.148.149.61,Ubuntu 22.04,16,Seguridad,Mail Server
+db-92.beasley.com,132.198.253.61,Ubuntu 22.04,2,Marketing,File Server
+desktop-20.mills.com,42.163.120.239,CentOS 7,16,Marketing,Mail Server
+srv-37.hill-perez.com,163.80.180.5,Windows Server 2019,16,Seguridad,Monitoring
+lt-60.chung-howard.org,14.252.182.69,Windows Server 2019,32,IT,Database
+web-10.callahan-thompson.com,81.1.53.142,CentOS 7,16,IT,Web Server
+db-35.rhodes.net,3.245.58.31,Windows Server 2019,16,RRHH,Mail Server
+db-34.gross.org,125.134.123.146,Debian 11,8,RRHH,Backup
+laptop-95.chapman-king.com,5.94.159.26,Debian 11,32,Marketing,Mail Server
+db-49.elliott-aguilar.com,149.70.152.205,CentOS 7,16,Finanzas,Monitoring
+web-50.leonard.org,130.158.158.32,Windows Server 2019,2,IT,Mail Server
+web-66.stafford.com,110.74.5.174,Windows Server 2019,32,IT,Monitoring
+laptop-04.mullins.com,20.0.55.230,CentOS 7,4,Seguridad,Monitoring
+db-17.reyes.com,180.173.196.182,Ubuntu 22.04,2,IT,Web Server
+lt-76.smith.com,205.74.123.106,Debian 11,16,Operaciones,Web Server
+desktop-22.carpenter.com,66.247.61.128,Windows Server 2022,8,Marketing,Backup
+desktop-26.hall-miller.com,145.205.90.103,Debian 11,32,Seguridad,Web Server
+desktop-54.schmidt.info,63.202.113.144,Windows Server 2019,8,Finanzas,File Server
+db-79.ware-bates.com,17.80.165.97,Windows Server 2019,8,Operaciones,File Server
+db-70.holt.com,189.17.60.184,Windows Server 2022,2,Finanzas,Web Server
+db-87.sellers.biz,167.115.74.235,Windows Server 2019,2,Marketing,File Server
+laptop-18.dennis.org,44.242.138.249,Ubuntu 22.04,4,Operaciones,Database
+email-41.rogers.com,35.186.33.39,CentOS 7,2,Finanzas,Web Server
+lt-43.black.com,181.41.125.118,CentOS 7,32,Operaciones,Monitoring
+email-86.moore.info,132.136.116.233,Windows Server 2019,32,Operaciones,Database
+lt-42.sanchez-barr.net,141.181.33.87,Ubuntu 22.04,8,RRHH,Monitoring
+web-13.mueller.com,101.13.149.125,Windows Server 2019,2,Seguridad,Mail Server
+lt-96.cortez.info,123.205.144.198,Ubuntu 22.04,4,RRHH,Mail Server
+srv-09.martinez-smith.biz,9.233.99.53,CentOS 7,2,Seguridad,Monitoring
+db-42.fox.com,40.83.140.241,CentOS 7,16,IT,Mail Server
+db-42.lowe.com,43.74.44.196,CentOS 7,8,IT,Database
+desktop-89.miller.biz,9.47.117.16,CentOS 7,4,RRHH,Web Server
+desktop-88.moran.com,159.141.150.59,Windows Server 2022,32,RRHH,Backup
+srv-44.sanchez.net,119.115.136.189,CentOS 7,16,Marketing,Backup
+laptop-70.flynn.com,9.160.150.185,Ubuntu 22.04,2,Finanzas,Web Server
+laptop-36.oliver-barber.com,179.70.206.173,Debian 11,2,Finanzas,Web Server
+web-54.castro.com,84.4.124.57,Ubuntu 22.04,16,IT,File Server
+email-26.boyer-aguilar.com,123.50.112.195,Windows Server 2019,2,Seguridad,Mail Server
+desktop-64.edwards.com,156.105.0.139,Ubuntu 22.04,32,Operaciones,Web Server
+lt-62.smith.com,143.85.2.175,Debian 11,4,Seguridad,Database
+lt-87.myers.com,199.5.233.74,Ubuntu 22.04,16,RRHH,Web Server
+db-00.jones.com,208.4.141.154,Ubuntu 22.04,8,Seguridad,Backup
+lt-74.hamilton-cline.com,25.48.71.54,Debian 11,2,Finanzas,Monitoring
+laptop-48.caldwell-cohen.biz,73.10.12.8,Debian 11,16,Marketing,Mail Server
+laptop-22.woods-cooley.com,193.238.149.72,Debian 11,16,RRHH,File Server
+desktop-42.white-fisher.com,105.226.119.171,Debian 11,4,Finanzas,Backup
+web-66.dean-levine.biz,1.126.251.232,Windows Server 2022,16,Finanzas,File Server
+laptop-86.wood.net,71.73.184.14,Ubuntu 22.04,4,Seguridad,Web Server
+web-63.houston-burgess.com,223.230.67.17,Debian 11,32,Finanzas,Mail Server
+web-71.zimmerman-farmer.net,44.71.56.66,Windows Server 2019,4,RRHH,File Server
+laptop-43.williams.com,123.60.190.117,Windows Server 2022,8,RRHH,Monitoring
+web-44.wiggins.com,186.210.211.25,CentOS 7,8,Marketing,Mail Server
+db-19.marshall-martin.biz,134.245.126.148,Windows Server 2022,32,RRHH,Database
+srv-93.randolph.info,124.9.186.249,Windows Server 2019,4,Operaciones,Database
+srv-60.estes.info,109.197.167.107,Debian 11,2,Seguridad,Mail Server
+laptop-84.cuevas.info,153.159.84.245,Windows Server 2019,4,Marketing,Monitoring
+srv-48.daniels.net,161.239.166.154,Windows Server 2022,2,Finanzas,Backup
+laptop-27.chan.com,91.40.168.12,Windows Server 2022,2,Operaciones,Web Server
+desktop-82.joseph-johnson.net,196.141.221.122,Debian 11,4,Finanzas,File Server
+web-17.olson-mullins.net,95.252.159.79,Windows Server 2019,32,Finanzas,Monitoring
+desktop-94.rivera.com,199.78.113.23,Ubuntu 22.04,32,Seguridad,Database
+db-13.hicks.biz,190.55.39.22,Debian 11,8,Marketing,Mail Server
+srv-78.howell.info,217.123.133.93,Ubuntu 22.04,16,Finanzas,Mail Server
+srv-01.taylor.biz,83.1.206.119,Windows Server 2022,4,Operaciones,Backup
+web-93.patrick.org,156.129.177.158,Ubuntu 22.04,8,Seguridad,Monitoring
+db-15.freeman.info,27.165.167.200,Ubuntu 22.04,32,Finanzas,Database
+lt-33.vega-harris.com,11.48.67.235,CentOS 7,8,Finanzas,Web Server
+email-40.wade.info,9.63.130.100,Debian 11,2,Operaciones,File Server
+web-22.meyer.com,67.67.226.123,Ubuntu 22.04,4,RRHH,File Server
+laptop-53.huber.net,81.90.252.150,CentOS 7,16,Seguridad,Web Server
+lt-26.kim.com,169.146.217.96,CentOS 7,32,IT,Mail Server
+web-39.davis.com,192.82.254.113,Windows Server 2022,32,Finanzas,Database
+laptop-01.pena-randall.com,48.66.216.181,Debian 11,16,IT,Web Server
+db-02.oconnell.org,5.192.26.44,Windows Server 2019,4,IT,File Server
+desktop-70.daniels-hardy.com,13.230.90.105,Ubuntu 22.04,4,Operaciones,Database
+db-69.hill.com,150.50.25.3,Windows Server 2019,2,Operaciones,Database
+db-63.newton.com,146.116.214.210,Windows Server 2019,16,IT,Monitoring
+email-96.glass-howard.com,170.207.185.154,Windows Server 2019,32,Marketing,Monitoring
+srv-34.brown.info,47.4.141.74,Windows Server 2019,16,Seguridad,Monitoring
+lt-00.bautista-diaz.org,12.25.184.141,Ubuntu 22.04,16,Marketing,Monitoring
+email-70.bonilla.biz,41.214.55.132,Windows Server 2019,16,Marketing,Web Server
+srv-75.cobb-cohen.biz,209.171.243.56,CentOS 7,2,Seguridad,File Server
+laptop-21.collier.org,12.10.97.149,Ubuntu 22.04,8,Marketing,Database
+db-23.taylor.biz,22.46.35.164,CentOS 7,4,Finanzas,Monitoring
+lt-22.cole.com,165.107.10.145,CentOS 7,16,Marketing,Mail Server
+lt-18.thompson.com,4.66.47.223,Debian 11,32,IT,Monitoring
+lt-67.wilson.info,134.180.254.30,Windows Server 2022,4,Marketing,Database
+email-07.douglas-mcdowell.com,129.141.107.239,CentOS 7,32,Operaciones,File Server
+lt-20.davis.com,214.201.122.106,Debian 11,4,Seguridad,Monitoring
+db-45.stephenson-macias.org,27.38.63.197,Windows Server 2022,2,Marketing,File Server
+desktop-64.craig.com,120.57.210.188,Windows Server 2019,16,Finanzas,File Server
+web-37.cochran.info,153.242.124.247,CentOS 7,8,RRHH,File Server
+laptop-96.mitchell.com,97.250.124.116,CentOS 7,2,Seguridad,Web Server
+desktop-25.perez.com,67.244.50.255,Windows Server 2019,8,Seguridad,Backup
+db-26.kim.com,103.13.45.188,Windows Server 2022,2,Operaciones,File Server
+web-12.palmer.com,17.173.148.39,Debian 11,4,IT,Web Server
+lt-65.lawrence.com,115.193.216.6,Windows Server 2019,8,Marketing,File Server
+web-04.boone.net,132.226.13.2,Windows Server 2019,16,Operaciones,File Server
+email-21.lawson.com,171.10.131.105,Ubuntu 22.04,8,Marketing,Monitoring
+srv-52.price.com,118.52.57.161,Windows Server 2019,4,Operaciones,File Server
+srv-23.morris.com,172.89.213.44,Ubuntu 22.04,2,Marketing,File Server
+laptop-06.scott.com,206.176.43.206,Windows Server 2022,32,RRHH,Monitoring
+desktop-09.evans.com,20.99.141.27,Debian 11,8,Finanzas,Database
+web-59.baker.com,56.113.210.186,Ubuntu 22.04,32,Operaciones,Backup
+srv-10.oneill-adams.com,144.60.93.163,Windows Server 2019,32,Operaciones,Monitoring
+web-42.adams-tran.com,81.38.152.193,Windows Server 2022,4,Marketing,Backup
+srv-41.butler.com,58.91.99.170,CentOS 7,8,Finanzas,File Server
+web-55.williams-ramos.com,118.214.203.93,CentOS 7,8,RRHH,Mail Server
+desktop-02.aguilar.com,12.235.255.139,Windows Server 2019,8,Finanzas,Web Server
+srv-29.patel-marsh.com,93.107.241.1,CentOS 7,4,Finanzas,Web Server
+laptop-43.fischer.org,132.45.77.21,CentOS 7,16,IT,Mail Server
+db-49.knight.org,163.95.62.239,Debian 11,32,IT,Backup
+laptop-72.powers-bradley.org,72.196.253.248,Ubuntu 22.04,4,Marketing,Database
+web-86.young.net,217.217.191.88,Ubuntu 22.04,16,Finanzas,Mail Server
+db-53.cooper.net,209.165.9.130,Ubuntu 22.04,4,Operaciones,Monitoring
+desktop-95.howell.com,204.187.119.63,Debian 11,16,Finanzas,Database
+laptop-71.herman.com,166.111.170.5,CentOS 7,2,RRHH,Mail Server
+laptop-14.hoffman-mitchell.com,83.48.5.142,CentOS 7,16,IT,Mail Server
+desktop-05.hoover.com,92.27.180.173,CentOS 7,8,Marketing,File Server
+laptop-32.lewis.net,145.104.68.24,Debian 11,16,IT,Database
+db-06.campbell-nash.org,205.18.122.59,Windows Server 2022,16,Operaciones,Backup
+laptop-91.dawson.org,159.214.237.4,Ubuntu 22.04,2,RRHH,Monitoring
+web-36.haynes.com,170.227.164.7,CentOS 7,8,Marketing,Mail Server
+web-63.brown.net,57.172.101.15,CentOS 7,8,Seguridad,File Server
+laptop-30.day.biz,96.28.231.163,Ubuntu 22.04,16,Seguridad,Backup
+desktop-67.jones.com,164.60.106.20,Windows Server 2022,16,Finanzas,Monitoring
+srv-94.thomas.com,129.41.123.138,CentOS 7,32,Finanzas,Mail Server
+email-89.daniels-black.com,97.172.0.98,Debian 11,8,Finanzas,Database
+db-80.bush-harris.biz,211.228.35.219,Ubuntu 22.04,32,RRHH,Backup
+desktop-21.long.net,165.159.153.116,Windows Server 2022,4,IT,Monitoring
+desktop-86.bowman.com,139.233.144.174,Ubuntu 22.04,4,IT,Mail Server
+lt-04.wells-garcia.info,35.73.99.215,Debian 11,4,Operaciones,Database
+db-36.bailey-mcmahon.net,82.254.15.1,Ubuntu 22.04,16,RRHH,Database
+email-56.tate.net,124.122.138.233,CentOS 7,2,Seguridad,Web Server
+db-51.jones-coleman.com,200.51.202.199,Windows Server 2019,8,Finanzas,Mail Server
+web-25.howe.info,5.185.202.26,Debian 11,8,Marketing,Database
+web-44.moreno-shea.com,80.21.91.77,Windows Server 2022,2,Marketing,Database
+db-50.williams.com,118.42.213.96,Debian 11,16,Seguridad,Database
+db-07.martinez.com,118.181.200.78,Windows Server 2022,4,IT,Web Server
+email-63.williamson-cooper.com,129.51.132.36,Windows Server 2019,2,IT,Database
+db-11.owens-carpenter.org,214.50.215.70,Ubuntu 22.04,32,Finanzas,File Server
+email-12.garcia.com,206.247.221.253,Windows Server 2019,4,IT,Mail Server
+lt-90.santiago.biz,14.241.145.199,Ubuntu 22.04,32,IT,Mail Server
+srv-02.robertson.info,139.248.93.123,CentOS 7,16,IT,Database
+srv-29.thompson.org,51.28.62.27,Ubuntu 22.04,16,Marketing,Backup
+srv-12.jones.org,186.173.7.248,Windows Server 2022,4,Seguridad,File Server
+db-32.clark.org,140.195.157.171,CentOS 7,2,Seguridad,Monitoring
+email-97.johnson-nicholson.com,34.0.211.85,Windows Server 2022,4,Operaciones,Backup
+lt-84.blevins.com,145.47.132.189,Ubuntu 22.04,16,Finanzas,File Server
+email-35.baker.com,222.115.69.250,Debian 11,32,Finanzas,Backup
+lt-20.barnes.com,197.145.251.246,Debian 11,2,IT,Backup
+laptop-29.michael-shannon.com,128.155.215.66,Windows Server 2022,16,Operaciones,Web Server
+laptop-51.lopez.com,108.47.26.116,Windows Server 2019,4,IT,Backup
+desktop-18.haney-richards.com,143.73.51.140,Debian 11,16,IT,Backup
+srv-27.martinez.com,146.159.67.252,Windows Server 2019,8,IT,Mail Server
+web-92.kim-carter.info,69.111.236.177,Windows Server 2019,16,Seguridad,Backup
+web-26.cummings-watson.com,223.201.43.94,Debian 11,16,RRHH,Backup
+db-37.mitchell-barr.com,130.92.134.218,Debian 11,8,Operaciones,Backup
+email-70.aguilar.org,180.22.36.164,CentOS 7,32,Operaciones,Backup
+lt-91.frank.net,26.252.63.228,Debian 11,32,Finanzas,Database
+db-24.gentry-ferguson.com,141.202.41.30,Ubuntu 22.04,32,Operaciones,Monitoring
+web-11.horn.com,72.27.196.188,Ubuntu 22.04,8,Seguridad,File Server
+srv-36.martinez.com,11.201.63.198,Debian 11,32,RRHH,Mail Server
+laptop-12.ford.net,151.171.238.67,Debian 11,32,Marketing,Monitoring
+lt-81.young-butler.com,82.180.61.76,Debian 11,2,Finanzas,Mail Server
+desktop-41.roberson.com,6.71.163.14,Windows Server 2022,4,RRHH,Database
+laptop-41.brooks-ryan.com,188.39.166.85,Windows Server 2019,32,Operaciones,Monitoring
+lt-05.smith.info,87.95.194.241,Windows Server 2022,16,Marketing,Database
+srv-52.scott-simpson.com,213.51.164.209,Ubuntu 22.04,16,Operaciones,Mail Server
+laptop-14.riddle.com,95.97.246.60,Windows Server 2022,8,Marketing,Mail Server
+lt-53.rose.info,126.233.229.64,Windows Server 2022,2,Marketing,File Server
+db-40.foster.com,219.84.224.82,Debian 11,4,Finanzas,Mail Server
+email-37.lewis.com,107.92.133.114,CentOS 7,4,RRHH,Web Server
+lt-36.evans.com,179.143.254.196,Windows Server 2022,8,RRHH,Web Server
+desktop-00.ibarra.info,98.61.139.196,Debian 11,8,Marketing,Monitoring
+email-07.clayton.net,204.172.183.105,Windows Server 2022,16,Operaciones,Web Server
+srv-67.chambers.com,167.129.168.164,Windows Server 2022,4,Marketing,Database
+desktop-14.ferguson-mills.com,17.78.180.147,CentOS 7,2,IT,File Server
+web-91.heath.com,92.106.220.36,Windows Server 2022,8,IT,Monitoring
+desktop-17.sullivan.info,212.198.5.222,Ubuntu 22.04,8,Seguridad,Database
+srv-34.jennings.net,116.132.105.192,CentOS 7,8,Seguridad,File Server
+laptop-15.lawson.com,9.96.79.245,Debian 11,32,Seguridad,Monitoring
+laptop-84.kelly.org,111.92.189.237,CentOS 7,8,Finanzas,Backup
+laptop-12.martinez.org,65.37.53.161,Windows Server 2019,4,RRHH,Monitoring
+web-70.peterson.biz,163.115.76.140,CentOS 7,2,RRHH,Database
+lt-79.gibson-cox.com,87.42.180.201,Ubuntu 22.04,2,IT,File Server
+db-64.carey.com,172.216.188.138,Windows Server 2019,2,IT,Backup
+db-39.young.com,191.181.218.12,Debian 11,2,Seguridad,Mail Server
+web-26.smith.info,212.126.229.99,Windows Server 2022,32,RRHH,Monitoring
+desktop-09.stout.com,42.147.66.139,CentOS 7,16,Finanzas,Mail Server
+web-13.chambers-johnston.com,13.206.158.101,CentOS 7,4,Operaciones,Web Server
+email-64.mccarty.info,143.128.1.61,Windows Server 2019,32,RRHH,Web Server
+lt-97.miller.com,87.52.6.246,Windows Server 2022,2,Finanzas,Backup
+web-96.mccann.com,198.86.53.41,CentOS 7,2,IT,Web Server
+web-72.bruce-may.com,183.36.94.139,Ubuntu 22.04,8,Finanzas,Backup
+db-93.hayes.org,71.111.161.237,Windows Server 2022,8,Finanzas,Backup
+desktop-19.mueller.com,154.87.3.232,Ubuntu 22.04,8,IT,Database
+db-12.james.com,143.100.66.46,Windows Server 2019,4,RRHH,Mail Server
+srv-82.brown.org,151.163.67.238,Debian 11,2,RRHH,Backup
+email-02.gutierrez.biz,38.51.221.184,Windows Server 2022,8,Finanzas,Mail Server
+laptop-42.curtis-thompson.com,80.26.19.61,Ubuntu 22.04,8,IT,Database
+lt-42.knox.com,153.0.99.179,CentOS 7,32,Seguridad,Mail Server
+lt-73.dougherty.com,89.172.172.125,Ubuntu 22.04,2,Marketing,Web Server
+srv-87.meyer.com,94.24.201.70,Windows Server 2019,2,Marketing,Backup
+laptop-72.gardner.com,15.112.102.74,Debian 11,8,RRHH,Backup
+srv-09.hayes.info,157.213.52.252,Windows Server 2019,16,Seguridad,Monitoring
+web-68.casey.com,198.249.123.96,Ubuntu 22.04,8,Operaciones,Backup
+srv-84.sanders-collins.com,25.100.189.62,Windows Server 2022,2,IT,File Server
+email-81.donaldson.info,43.166.245.136,Ubuntu 22.04,4,Marketing,Mail Server
+laptop-45.ramos-montoya.info,124.180.136.146,Windows Server 2022,8,Finanzas,File Server
+laptop-60.alvarez.info,41.38.223.99,CentOS 7,16,Finanzas,Backup
+db-92.finley.com,220.61.75.187,CentOS 7,4,Operaciones,Monitoring
+email-75.green.com,92.158.168.249,Debian 11,4,Finanzas,File Server
+laptop-22.mata.info,99.228.186.120,Windows Server 2019,8,Finanzas,Backup
+desktop-40.woods.com,135.195.204.103,Windows Server 2019,8,Marketing,Mail Server
+email-90.patrick.com,23.127.91.217,CentOS 7,32,IT,File Server
+email-07.stevens.com,78.110.244.243,Debian 11,8,Operaciones,Monitoring
+laptop-56.yates.com,191.78.242.244,CentOS 7,16,RRHH,Monitoring
+db-27.vega-robertson.com,115.39.96.122,CentOS 7,16,Operaciones,File Server
+email-91.weeks.com,139.31.127.199,Windows Server 2019,16,Operaciones,Database
+desktop-63.bailey-davis.com,100.13.67.60,Windows Server 2019,4,RRHH,Web Server
+email-23.martin.com,186.200.133.145,CentOS 7,4,Marketing,Backup
+db-34.simpson.com,12.79.27.183,CentOS 7,4,Marketing,Mail Server
+desktop-44.richard.com,142.88.211.226,Windows Server 2019,4,IT,File Server
+web-81.stout.org,137.68.158.198,Windows Server 2022,8,Seguridad,Backup
+db-12.johnson.com,63.235.170.184,Windows Server 2019,2,Operaciones,Monitoring
+db-07.sandoval-jarvis.com,143.52.152.195,Debian 11,16,Finanzas,Backup
+desktop-65.olson-rivera.net,195.46.121.237,CentOS 7,32,Operaciones,Mail Server
+email-77.ewing-wilson.com,6.61.192.149,Debian 11,16,Operaciones,Backup
+db-61.wilson.info,16.135.57.227,Debian 11,4,RRHH,Mail Server
+email-78.valdez.com,79.149.195.207,Windows Server 2019,8,Seguridad,Monitoring
+srv-15.contreras-moore.net,109.82.118.177,Windows Server 2022,32,Operaciones,Backup
+desktop-95.osborne-green.com,49.123.73.141,Debian 11,16,IT,Web Server
+email-31.fuentes-shah.com,73.92.105.74,Debian 11,32,Finanzas,File Server
+email-87.lynn.com,65.118.151.89,Debian 11,8,Seguridad,Monitoring
+web-55.bird.com,165.89.75.158,CentOS 7,2,IT,Monitoring
+laptop-78.esparza.com,109.53.175.15,Windows Server 2022,2,Seguridad,Monitoring
+email-00.miller.net,13.13.76.56,CentOS 7,8,Operaciones,Backup
+web-95.morales.org,222.139.100.183,Windows Server 2022,8,RRHH,File Server
+laptop-53.mcdowell-bradshaw.biz,80.220.243.22,CentOS 7,4,RRHH,Monitoring
+email-92.carpenter-munoz.info,54.7.49.134,Windows Server 2022,16,RRHH,File Server
+db-49.williamson-aguilar.com,61.102.158.193,Windows Server 2019,32,RRHH,Database
+lt-69.chase-kirby.net,166.158.103.36,Windows Server 2022,32,RRHH,Mail Server
+laptop-90.holloway-long.com,63.177.84.156,Debian 11,4,Finanzas,File Server
+db-15.gibson-booker.com,173.97.211.83,Windows Server 2022,32,Marketing,Monitoring
+laptop-62.howard.com,149.117.3.133,CentOS 7,8,RRHH,Monitoring
+email-83.evans-martinez.biz,13.253.1.142,Windows Server 2019,32,RRHH,Web Server
+desktop-19.stark-houston.com,144.60.121.162,Windows Server 2019,8,Operaciones,Web Server
+lt-12.berry-scott.com,103.15.40.3,Debian 11,32,IT,Web Server
+laptop-13.hall-webster.org,120.28.187.209,Ubuntu 22.04,4,IT,Database
+db-69.ross-caldwell.biz,152.71.107.25,CentOS 7,16,IT,Mail Server
+lt-06.le.net,33.175.247.73,Windows Server 2019,2,IT,File Server
+lt-96.brown.net,59.83.74.22,Ubuntu 22.04,2,Marketing,Database
+lt-78.smith.com,13.61.155.67,Windows Server 2019,2,Finanzas,Backup
+web-21.fitzgerald-lee.com,73.148.160.198,Debian 11,8,RRHH,Web Server
+db-90.valdez-cooper.com,33.30.215.198,Windows Server 2019,4,IT,Mail Server
+desktop-82.johnson.com,47.234.6.249,CentOS 7,16,Seguridad,Mail Server
+db-05.hayes-castro.com,153.254.101.228,Ubuntu 22.04,16,Marketing,Mail Server
+laptop-94.stewart.biz,31.104.47.178,Windows Server 2019,4,Finanzas,Mail Server
+laptop-11.hernandez.com,115.166.41.217,CentOS 7,2,IT,Backup
+srv-30.harris.org,48.34.193.72,Debian 11,32,IT,Mail Server
+email-76.taylor-anderson.com,200.27.21.77,Ubuntu 22.04,4,Marketing,File Server
+web-30.jackson.com,189.78.246.249,CentOS 7,4,Finanzas,File Server
+srv-77.hayden.com,37.154.158.216,Windows Server 2019,8,RRHH,Database
+email-11.diaz.com,154.76.6.50,Windows Server 2022,2,RRHH,Backup
+laptop-57.howard.com,56.6.249.42,CentOS 7,32,Seguridad,Web Server
+srv-92.jefferson.com,19.90.36.52,Windows Server 2019,4,Marketing,Database
+srv-41.howard.com,102.42.184.150,Ubuntu 22.04,2,Marketing,Monitoring
+db-88.nguyen.com,72.65.18.112,Windows Server 2022,32,IT,Backup
+email-87.fuller.com,165.98.18.16,Windows Server 2022,8,Seguridad,Database
+desktop-14.travis-taylor.org,161.11.113.66,CentOS 7,16,Marketing,Backup
+laptop-30.allison-ford.com,21.68.38.48,Windows Server 2019,32,Marketing,File Server
+lt-48.lee-price.info,58.68.97.88,Ubuntu 22.04,8,RRHH,File Server
+laptop-60.martin-potter.com,142.143.242.59,Ubuntu 22.04,16,RRHH,Web Server
+laptop-65.banks.com,102.145.48.136,Windows Server 2019,32,Finanzas,Web Server
+web-52.smith.net,4.235.109.54,Ubuntu 22.04,4,Finanzas,Web Server
+srv-91.edwards-andrade.com,118.2.109.126,Ubuntu 22.04,16,Operaciones,Database
+srv-70.price.net,20.45.8.65,Debian 11,2,IT,Database
+web-31.moody-hall.com,213.48.250.189,Windows Server 2022,32,Operaciones,Monitoring
+srv-73.roberson-thomas.com,61.5.111.106,Windows Server 2019,8,IT,File Server
+email-19.taylor-johnson.info,196.191.83.115,Windows Server 2022,16,Marketing,Web Server
+desktop-84.rice.com,43.200.5.138,Ubuntu 22.04,32,Operaciones,Backup
+desktop-14.jones.com,144.27.197.135,Ubuntu 22.04,4,RRHH,File Server
+desktop-40.carroll.com,183.125.82.74,Ubuntu 22.04,8,RRHH,Mail Server
+desktop-64.turner.org,55.70.245.53,Debian 11,16,Finanzas,File Server
+srv-93.compton.com,168.24.7.152,Windows Server 2022,4,Finanzas,Backup
+desktop-51.olsen-villarreal.biz,124.247.173.193,Ubuntu 22.04,2,Marketing,Web Server
+db-73.russo.net,168.59.131.187,Windows Server 2022,32,Seguridad,File Server
+db-03.graham.com,46.195.211.11,Debian 11,8,Seguridad,Mail Server
+db-98.gutierrez.org,6.188.145.178,Windows Server 2022,2,RRHH,Backup
+email-11.morton.info,103.246.148.63,Ubuntu 22.04,4,Operaciones,Web Server
+laptop-12.olsen-williams.info,31.19.14.173,CentOS 7,2,Marketing,Backup
+lt-05.howard.com,15.113.149.23,Debian 11,32,IT,Web Server
+web-54.hurst.info,29.37.120.118,Ubuntu 22.04,4,Operaciones,Backup
+desktop-17.hayes.org,12.240.52.8,Windows Server 2022,2,RRHH,Backup
+desktop-98.hull.net,93.47.162.195,Debian 11,2,RRHH,Monitoring
+web-14.maddox.com,176.193.62.63,CentOS 7,8,Marketing,Database
+web-01.cook.com,54.24.184.8,CentOS 7,16,Marketing,File Server
+email-54.gomez.net,151.169.190.7,Debian 11,8,IT,Monitoring
+laptop-77.perry.com,203.118.0.150,Windows Server 2022,16,Operaciones,Monitoring
+lt-65.reid.com,40.240.43.236,Debian 11,4,RRHH,Monitoring
+email-09.barron.com,72.32.11.26,Ubuntu 22.04,2,IT,Web Server
+lt-63.anderson-perez.info,33.233.76.36,CentOS 7,2,Finanzas,Mail Server
+db-35.haney.com,214.143.196.16,Windows Server 2019,32,Marketing,Mail Server
+laptop-31.wiley.biz,85.151.92.200,Ubuntu 22.04,32,RRHH,Backup
+email-65.nelson-ray.com,9.180.49.234,Windows Server 2019,4,IT,Mail Server
+laptop-84.robertson.com,81.193.241.211,Ubuntu 22.04,32,Finanzas,Web Server
+laptop-74.tyler.biz,141.251.43.254,Windows Server 2019,32,RRHH,Monitoring
+laptop-95.carter.info,56.71.163.105,Debian 11,16,Marketing,Web Server
+db-98.powell-green.com,5.145.225.217,Windows Server 2019,2,RRHH,Backup
+desktop-49.morris-adams.info,197.37.52.255,Windows Server 2019,16,Finanzas,Monitoring
+desktop-14.lewis.info,90.105.139.49,Debian 11,32,RRHH,File Server
+lt-29.silva-livingston.com,140.73.8.252,Windows Server 2022,2,Seguridad,Mail Server
+lt-55.boyd-wilson.net,60.129.46.248,Windows Server 2019,2,Operaciones,Mail Server
+srv-27.gallagher-owens.com,219.125.171.229,Ubuntu 22.04,4,Operaciones,Database
+lt-84.randolph.com,123.125.188.173,Windows Server 2022,32,RRHH,Database
+laptop-96.gillespie.com,134.139.5.29,CentOS 7,4,RRHH,Backup
+db-03.russell-walsh.com,123.226.59.252,Windows Server 2019,32,Marketing,Backup
+srv-16.roberts.com,185.114.120.85,CentOS 7,16,RRHH,Monitoring
+lt-23.martinez-vega.org,45.21.89.193,Windows Server 2019,8,Operaciones,File Server
+desktop-30.davis.com,110.2.232.206,CentOS 7,32,Marketing,Database
+lt-21.boyle-hawkins.org,198.153.2.70,Windows Server 2022,2,RRHH,Database
+laptop-79.thomas-lee.com,114.101.177.136,Debian 11,8,Operaciones,Backup
+desktop-99.white.info,186.8.138.194,Ubuntu 22.04,8,RRHH,File Server
+laptop-39.patton-moody.net,170.164.235.187,Windows Server 2022,8,Marketing,Mail Server
+laptop-03.collins.org,210.95.232.76,CentOS 7,16,Operaciones,Monitoring
+email-35.parker-carlson.com,18.11.96.240,Windows Server 2019,4,Operaciones,Database
+srv-55.chandler.net,153.112.190.211,CentOS 7,32,Seguridad,Web Server
+email-96.jones-graves.biz,168.33.195.79,Windows Server 2019,16,Finanzas,Mail Server
+srv-27.sanders.com,147.59.225.157,Windows Server 2019,2,Operaciones,Mail Server
+db-15.herrera.net,211.114.134.143,Windows Server 2019,8,Seguridad,Web Server
+email-48.barnes.com,123.17.99.102,CentOS 7,8,Seguridad,Database
+email-87.small.net,70.65.179.3,Ubuntu 22.04,2,RRHH,Web Server
+web-34.thompson.com,133.53.252.82,Debian 11,16,IT,File Server
+lt-04.martin-gutierrez.com,27.193.147.193,Ubuntu 22.04,8,RRHH,File Server
+lt-88.larson-pittman.com,33.67.218.14,Ubuntu 22.04,8,Operaciones,Mail Server
+desktop-89.knight.com,65.165.38.137,Ubuntu 22.04,32,Seguridad,Monitoring
+laptop-03.shelton.com,91.97.126.63,Windows Server 2019,4,RRHH,Backup
+desktop-63.burgess-young.com,124.228.75.87,CentOS 7,8,Operaciones,Mail Server
+desktop-14.lozano-barker.net,142.150.56.3,CentOS 7,8,IT,Backup
+desktop-74.owens.biz,124.101.206.156,Windows Server 2022,2,Operaciones,Web Server
+web-44.moore.com,124.209.132.163,Debian 11,32,RRHH,Database
+desktop-49.jones.com,48.17.50.219,CentOS 7,4,Finanzas,Database
+srv-43.estrada.biz,72.50.45.114,Windows Server 2019,32,Operaciones,Monitoring
+srv-51.jones-torres.biz,9.140.239.163,Windows Server 2019,8,RRHH,Backup
+desktop-42.turner.com,123.105.158.171,Windows Server 2022,16,Marketing,Database
+lt-89.thomas.com,195.248.170.22,Ubuntu 22.04,4,Operaciones,Monitoring
+lt-93.benson-bradley.com,144.17.107.187,CentOS 7,8,Finanzas,Web Server
+web-01.williams.com,6.4.19.174,Ubuntu 22.04,4,Operaciones,Backup
+lt-09.mills.com,223.31.99.217,Debian 11,16,Operaciones,Monitoring
+lt-59.fox.com,137.162.254.53,Debian 11,2,IT,Database
+lt-80.lewis.com,20.62.102.235,Windows Server 2022,4,Marketing,File Server
+db-15.holmes.info,98.33.93.157,Windows Server 2019,16,Marketing,Backup
+srv-41.salazar-ford.info,16.254.114.229,Windows Server 2022,16,Seguridad,Database
+lt-56.ball-butler.net,8.203.37.60,Debian 11,2,Operaciones,File Server
+db-17.parker.com,9.173.247.50,Ubuntu 22.04,2,Marketing,Web Server
+web-93.smith.com,117.143.248.67,Windows Server 2022,4,Operaciones,Database
+db-77.flores.info,128.32.170.77,Debian 11,32,RRHH,Backup
+db-81.conley.com,204.38.210.231,CentOS 7,16,Finanzas,File Server
+desktop-69.pierce-barajas.info,37.83.78.57,Ubuntu 22.04,8,Seguridad,Monitoring
+email-07.burnett.com,87.28.113.252,Ubuntu 22.04,32,IT,File Server
+lt-39.yoder-leblanc.net,110.15.121.195,Ubuntu 22.04,4,Finanzas,File Server
+email-93.taylor.com,23.195.205.84,Debian 11,2,Operaciones,Monitoring
+email-58.elliott.biz,74.160.46.88,CentOS 7,2,Seguridad,Mail Server
+srv-24.whitney.com,219.71.68.5,Debian 11,2,Operaciones,Monitoring
+desktop-15.thompson-foster.com,24.195.103.160,CentOS 7,4,Marketing,Mail Server
+desktop-37.jones-cross.com,193.4.93.75,CentOS 7,32,IT,Database
+email-67.montgomery.com,218.168.90.0,Debian 11,8,Marketing,Mail Server
+email-58.foley-campbell.com,161.13.168.206,Windows Server 2022,2,Marketing,Web Server
+desktop-91.wilson.net,223.113.206.143,Ubuntu 22.04,2,RRHH,Mail Server
+srv-52.wells.com,59.140.169.243,Windows Server 2022,16,Seguridad,Backup
+laptop-45.reynolds.com,139.80.7.66,Windows Server 2019,16,RRHH,Web Server
+desktop-65.bowen-wallace.com,97.246.194.120,Ubuntu 22.04,32,IT,Web Server
+desktop-68.smith-fields.com,44.112.200.182,Windows Server 2019,4,Finanzas,Backup
+db-71.pierce.com,73.229.186.29,Windows Server 2022,32,Finanzas,Mail Server
+laptop-55.maldonado.net,152.41.191.90,Windows Server 2022,4,Marketing,Mail Server
+db-73.lopez.net,109.185.155.236,Windows Server 2022,16,Finanzas,Backup
+laptop-03.arnold.com,154.34.228.83,Windows Server 2019,16,IT,Mail Server
+srv-05.peters.com,98.79.210.162,CentOS 7,2,Marketing,Database
+email-01.king.net,78.44.192.120,Debian 11,8,IT,Web Server
+email-00.alexander.info,194.55.237.97,Windows Server 2019,4,RRHH,Backup
+web-40.hicks-lee.biz,140.130.181.179,CentOS 7,32,Finanzas,File Server
+web-45.johnson.net,36.170.71.22,Debian 11,2,RRHH,Database
+desktop-37.mclaughlin.com,58.145.172.234,Debian 11,32,IT,Monitoring
+lt-63.edwards.net,2.228.186.203,CentOS 7,16,Operaciones,Web Server
+desktop-61.nguyen.com,56.206.226.95,Debian 11,32,Seguridad,Mail Server
+desktop-89.carrillo-lee.com,168.228.140.45,CentOS 7,8,RRHH,Database
+lt-70.gordon.org,68.228.23.184,Windows Server 2019,2,Marketing,File Server
+lt-79.brown-silva.com,33.97.35.85,Debian 11,4,RRHH,Web Server
+lt-66.hart.com,142.9.179.4,Ubuntu 22.04,8,Operaciones,File Server
+desktop-99.taylor.com,89.9.250.72,CentOS 7,4,RRHH,Database
+desktop-40.decker.info,156.81.255.111,CentOS 7,4,IT,File Server
+email-43.woods-white.biz,100.150.56.223,Ubuntu 22.04,8,Finanzas,Web Server
+email-11.moore.com,116.82.184.203,CentOS 7,16,Marketing,Database
+email-58.ramsey.com,76.16.111.113,Windows Server 2019,32,Operaciones,Mail Server
+db-42.jones.com,222.180.154.180,CentOS 7,8,Operaciones,Backup
+lt-59.williams.com,10.30.165.5,Windows Server 2019,32,Seguridad,Web Server
+email-41.castro.com,130.55.144.220,CentOS 7,16,Operaciones,Backup
+email-12.palmer.com,91.6.226.189,Ubuntu 22.04,16,Finanzas,Mail Server
+desktop-60.woodard.com,194.162.105.169,Windows Server 2019,16,RRHH,Monitoring
+db-49.campbell.com,131.208.237.137,Ubuntu 22.04,32,IT,Mail Server
+web-12.young.net,200.31.48.3,Windows Server 2019,8,Marketing,Monitoring
+laptop-05.knapp.com,36.79.148.46,Ubuntu 22.04,32,Finanzas,Monitoring
+desktop-07.koch.com,4.167.248.251,Windows Server 2022,8,RRHH,Backup
+laptop-60.rodriguez.com,15.77.182.162,Debian 11,32,Seguridad,File Server
+web-26.beck.com,209.179.47.170,Windows Server 2019,16,Marketing,File Server
+email-75.guerrero-taylor.info,104.68.87.21,CentOS 7,8,Seguridad,File Server
+lt-18.brown.com,125.90.207.20,Windows Server 2022,32,Seguridad,Monitoring
+lt-23.james.net,63.48.143.164,Debian 11,8,IT,Backup
+email-81.gray.com,176.116.119.92,Windows Server 2022,4,Operaciones,Database
+srv-60.moore-guerrero.com,138.150.95.33,CentOS 7,32,Seguridad,Web Server
+lt-75.mason.com,188.214.17.30,Ubuntu 22.04,4,Marketing,Backup
+email-25.williams.org,204.54.218.73,Windows Server 2019,2,IT,Mail Server
+web-24.gonzales-jackson.com,63.144.230.78,Windows Server 2022,2,Finanzas,Database
+srv-96.lawrence.com,161.191.148.24,Ubuntu 22.04,8,Marketing,Monitoring
+web-41.jones.com,159.211.141.190,Ubuntu 22.04,4,Finanzas,Mail Server
+web-62.king.org,221.192.158.252,Windows Server 2022,32,Finanzas,Web Server
+desktop-82.rasmussen.com,20.58.92.103,Windows Server 2019,8,Seguridad,Mail Server
+db-33.aguirre-scott.com,182.197.180.217,CentOS 7,4,Finanzas,File Server
+laptop-39.bird.com,65.142.110.118,Windows Server 2022,4,Finanzas,Backup
+email-13.galvan.com,181.0.99.38,Ubuntu 22.04,32,IT,Monitoring
+laptop-91.gates-leonard.com,140.153.134.129,Windows Server 2022,8,Seguridad,Backup
+db-79.jacobson.com,39.122.120.203,Windows Server 2019,32,Seguridad,Web Server
+db-06.nelson.org,138.164.12.87,CentOS 7,8,Marketing,Backup
+db-51.williams-buchanan.com,119.162.219.155,Windows Server 2022,4,RRHH,File Server
+email-63.kelly.org,38.101.117.249,CentOS 7,8,IT,Database
+email-65.solis-ray.com,33.226.228.132,CentOS 7,4,Finanzas,Backup
+lt-16.barnes-conner.com,4.103.55.23,Ubuntu 22.04,32,Finanzas,File Server
+desktop-28.hood.net,52.117.14.18,Windows Server 2022,8,Operaciones,File Server
+laptop-04.johnson.com,16.166.15.66,Ubuntu 22.04,32,Marketing,File Server
+email-91.williams.com,135.231.175.108,Windows Server 2019,32,Marketing,Monitoring
+srv-19.cruz.com,55.99.171.149,Windows Server 2022,16,IT,Monitoring
+email-20.taylor.com,43.157.86.209,Windows Server 2019,2,Finanzas,Database
+laptop-97.sanchez.com,86.8.140.3,Ubuntu 22.04,32,Seguridad,Backup
+lt-22.villarreal.net,67.88.55.152,Ubuntu 22.04,4,Seguridad,Database
+web-88.stokes.org,39.148.101.57,CentOS 7,2,Marketing,File Server
+desktop-55.shepard.com,171.243.19.161,Ubuntu 22.04,16,Seguridad,Mail Server
+desktop-67.curry.net,112.176.72.200,Ubuntu 22.04,16,Seguridad,File Server
+srv-53.solis-murphy.com,220.36.101.192,Windows Server 2019,2,Marketing,Web Server
+db-53.parker-martinez.com,157.181.106.8,Windows Server 2019,16,RRHH,Database
+desktop-86.rogers-flores.biz,88.40.218.140,CentOS 7,4,Finanzas,Monitoring
+db-10.davis-anderson.com,161.93.210.230,Ubuntu 22.04,8,IT,Monitoring
+srv-77.chambers.com,136.34.24.48,CentOS 7,32,Operaciones,File Server
+srv-97.morton-holland.org,28.47.244.204,CentOS 7,32,IT,File Server
+srv-68.rogers.org,18.8.129.47,CentOS 7,8,RRHH,Database
+web-88.lloyd.com,42.7.138.160,Ubuntu 22.04,4,IT,Monitoring
+srv-19.barnes.com,186.64.142.172,Windows Server 2019,32,Marketing,Mail Server
+desktop-45.martin.com,15.63.221.85,Ubuntu 22.04,32,RRHH,Monitoring
+laptop-73.martinez.info,166.184.235.206,Ubuntu 22.04,8,IT,Backup
+laptop-95.mitchell-hudson.com,51.189.79.102,Windows Server 2019,16,Operaciones,Mail Server
+laptop-18.myers.com,185.9.113.198,Debian 11,16,RRHH,Backup
+srv-40.reid.org,10.251.189.58,Debian 11,16,IT,Web Server
+lt-08.villanueva.org,53.16.189.140,Windows Server 2022,16,IT,Mail Server
+email-45.johns.com,60.203.153.93,Debian 11,16,Operaciones,Backup
+desktop-74.decker.com,215.150.169.175,Ubuntu 22.04,32,Seguridad,Backup
+db-21.phillips.info,38.154.100.109,Debian 11,16,Marketing,Database
+srv-78.tran.info,32.193.205.199,CentOS 7,2,Finanzas,Mail Server
+web-05.young-king.com,4.152.123.56,Ubuntu 22.04,16,Seguridad,Web Server
+web-71.king-waters.com,223.121.174.248,Debian 11,4,Marketing,Monitoring
+email-08.hicks-flores.com,147.233.73.216,Ubuntu 22.04,2,Operaciones,Database
+email-12.harrington.biz,121.224.191.203,Windows Server 2022,4,Finanzas,File Server
+email-40.holland-nguyen.info,121.217.243.125,Windows Server 2019,4,Operaciones,Backup
+lt-08.hunt.com,113.22.228.160,Debian 11,16,IT,File Server
+desktop-46.hooper.com,159.104.185.120,Debian 11,4,Marketing,Web Server
+desktop-73.knapp.com,142.61.211.162,Debian 11,4,Operaciones,Web Server
+laptop-47.mcgee-yates.com,109.95.127.173,CentOS 7,16,Marketing,Database
+lt-79.marshall.com,181.98.178.253,Ubuntu 22.04,4,Operaciones,File Server
+email-72.williams-robinson.com,28.88.90.58,Windows Server 2022,2,Seguridad,Web Server
+srv-67.hamilton-johnson.com,121.84.123.102,Debian 11,2,Operaciones,Monitoring
+desktop-18.stuart.com,52.150.80.255,Windows Server 2019,2,RRHH,Mail Server
+desktop-29.brown-fields.info,95.203.177.240,CentOS 7,16,IT,File Server
+email-64.mendoza.org,135.84.243.82,CentOS 7,32,RRHH,Backup
+srv-06.becker.com,147.116.178.217,CentOS 7,2,Operaciones,Mail Server
+web-43.olson.com,85.111.173.144,Debian 11,32,Marketing,Mail Server
+db-89.thomas-tanner.com,140.139.163.133,Debian 11,32,Seguridad,Monitoring
+srv-22.ramirez.com,178.55.219.20,Windows Server 2019,32,RRHH,Monitoring
+desktop-71.oneal-myers.com,13.69.176.130,Ubuntu 22.04,2,IT,Web Server
+email-50.garza-johnson.com,7.236.177.240,Debian 11,2,Finanzas,Backup
+web-43.brooks.biz,122.39.14.183,Debian 11,32,IT,Monitoring
+lt-86.smith.biz,156.28.218.223,Windows Server 2022,16,Finanzas,Monitoring
+web-57.ruiz.com,46.198.50.220,CentOS 7,4,RRHH,File Server
+db-14.alvarez.com,21.40.87.123,Ubuntu 22.04,32,Finanzas,Database
+lt-53.simon.biz,106.20.40.149,CentOS 7,16,Seguridad,Monitoring
+desktop-98.lewis.net,50.45.21.61,Windows Server 2022,16,Marketing,Monitoring
+desktop-59.reyes.com,160.215.170.159,CentOS 7,2,Marketing,Backup
+laptop-34.smith.biz,52.23.59.75,Windows Server 2019,8,IT,Monitoring
+laptop-68.duncan.com,99.104.186.149,CentOS 7,16,Seguridad,Mail Server
+email-71.price-solis.com,199.34.250.26,Windows Server 2022,8,RRHH,Database
+laptop-89.barnes.biz,132.251.223.209,Debian 11,8,Finanzas,Backup
+lt-70.lewis.net,112.74.247.228,Ubuntu 22.04,4,IT,File Server
+web-26.leach.com,91.230.216.141,CentOS 7,16,Finanzas,Backup
+email-92.weaver.net,17.100.232.124,CentOS 7,2,Marketing,Web Server
+desktop-86.mcbride.info,7.182.163.183,Windows Server 2019,32,Finanzas,Database
+lt-31.leon-stanley.com,173.28.119.135,CentOS 7,4,Seguridad,File Server
+srv-86.manning.com,107.64.195.228,CentOS 7,8,Finanzas,Mail Server
+db-46.lopez.biz,215.173.164.16,Windows Server 2019,8,Seguridad,Web Server
+srv-96.benitez.com,221.66.115.118,Debian 11,8,Operaciones,Web Server
+srv-47.fox.net,205.79.132.50,Debian 11,16,IT,File Server
+desktop-27.andrews-cochran.biz,156.32.11.35,CentOS 7,32,Finanzas,Monitoring
+srv-87.christian.com,165.210.142.80,Windows Server 2022,8,IT,Backup
+db-34.ferguson.biz,130.106.40.226,Ubuntu 22.04,8,Marketing,Mail Server
+web-54.clark-marsh.com,63.100.137.3,Windows Server 2019,32,Marketing,File Server
+srv-34.scott.info,29.147.164.106,Windows Server 2022,4,Operaciones,Database
+email-95.levy.com,57.11.22.209,Debian 11,4,IT,Web Server
+srv-06.little.org,33.106.68.82,Debian 11,16,Marketing,Web Server
+web-70.palmer.com,122.70.201.210,Debian 11,32,Marketing,Mail Server
+desktop-91.hill-woodard.com,179.59.31.192,CentOS 7,8,Marketing,Monitoring
+lt-82.fernandez.com,41.66.225.142,Ubuntu 22.04,8,Marketing,Monitoring
+desktop-83.mahoney-roberts.biz,17.62.111.128,Debian 11,8,Seguridad,Monitoring
+lt-49.mejia.com,158.159.38.6,Windows Server 2022,4,IT,File Server
+db-53.flores.com,6.10.186.39,Windows Server 2019,8,Seguridad,Database
+laptop-80.benton-ball.com,65.85.116.99,Windows Server 2022,8,Marketing,Backup
+desktop-67.doyle-williams.info,134.79.228.122,Windows Server 2022,8,RRHH,Mail Server
+db-98.fisher-robinson.com,144.95.251.158,Ubuntu 22.04,8,IT,File Server
+email-26.green.net,109.161.37.75,Ubuntu 22.04,16,Operaciones,Backup
+web-02.townsend-holloway.biz,111.45.97.80,Windows Server 2019,2,Finanzas,Mail Server
+lt-28.fitzgerald.com,90.78.28.74,CentOS 7,4,Seguridad,Database
+lt-69.brock.biz,7.16.228.43,CentOS 7,32,Seguridad,Database
+db-41.douglas.net,166.169.88.68,Debian 11,16,IT,File Server
+db-95.frye.com,131.98.148.183,Windows Server 2019,2,RRHH,Monitoring
+srv-97.santiago.com,86.208.55.118,Debian 11,16,Finanzas,File Server
+desktop-92.reyes.com,213.204.115.23,Debian 11,2,Operaciones,Monitoring
+web-63.campbell.net,220.35.142.199,Windows Server 2019,32,Marketing,Backup
+web-10.hill.com,53.58.197.233,Debian 11,2,Marketing,File Server
+web-50.harris.com,192.250.5.103,CentOS 7,2,Operaciones,Backup
+desktop-28.evans.com,52.122.234.18,CentOS 7,4,IT,Web Server
+web-14.campbell.com,131.146.224.191,CentOS 7,2,Marketing,Database
+db-31.hughes.org,113.28.163.178,Windows Server 2019,4,RRHH,Database
+laptop-02.park.com,5.187.230.104,Debian 11,8,IT,Web Server
+desktop-92.wilkerson.com,2.78.20.186,Windows Server 2019,16,Operaciones,File Server
+web-74.roberts.org,196.30.25.241,Windows Server 2019,16,Finanzas,Database
+db-74.anderson-campbell.com,91.34.113.153,Windows Server 2019,8,IT,Web Server
+db-80.malone.com,45.64.6.56,Debian 11,2,IT,Database
+laptop-56.koch-fox.net,149.109.180.54,Windows Server 2022,32,Operaciones,Web Server
+web-40.greene-clark.com,5.213.179.210,Ubuntu 22.04,16,Finanzas,File Server
+laptop-86.sosa.biz,189.197.84.150,Debian 11,16,Marketing,File Server
+lt-38.stevenson.biz,51.15.211.110,Windows Server 2022,4,Marketing,Backup
+email-82.wright.com,146.96.158.25,Windows Server 2022,2,RRHH,Database
+db-48.parks.com,167.97.160.49,Ubuntu 22.04,16,Operaciones,Monitoring
+laptop-04.brown.com,193.197.69.0,Windows Server 2019,4,RRHH,Backup
+laptop-43.riggs-jones.biz,31.185.26.195,CentOS 7,2,Finanzas,Database
+srv-39.smith.com,9.248.216.143,CentOS 7,2,Seguridad,Web Server
+desktop-20.underwood.com,164.100.253.248,Windows Server 2022,16,Operaciones,Mail Server
+email-78.warner.biz,123.46.144.6,CentOS 7,32,RRHH,Backup
+lt-99.hawkins-bauer.biz,15.17.74.110,CentOS 7,2,Finanzas,Backup
+srv-03.mullins-clements.com,83.82.92.106,Debian 11,8,Finanzas,Web Server
+srv-39.gutierrez.net,91.112.110.226,Windows Server 2022,8,Seguridad,File Server
+web-85.evans.biz,28.169.138.252,Debian 11,4,Finanzas,Monitoring
+email-09.reed.biz,119.156.77.123,Debian 11,2,Seguridad,Mail Server
+web-88.cisneros.info,166.160.179.236,Debian 11,16,Marketing,Mail Server
+srv-69.norton-rivers.com,153.217.52.217,Windows Server 2019,4,Marketing,Monitoring
+lt-63.savage.org,169.112.176.168,Windows Server 2022,16,Marketing,Mail Server
+laptop-00.hall.info,31.232.85.193,CentOS 7,32,RRHH,Monitoring
+laptop-72.anderson-perez.com,129.135.232.31,Windows Server 2022,4,RRHH,Mail Server
+email-14.rivera-sanders.com,44.171.212.229,CentOS 7,8,RRHH,Web Server
+db-14.gordon.com,203.9.139.47,Windows Server 2022,8,Operaciones,Web Server
+srv-97.steele-mora.org,130.86.132.180,CentOS 7,8,Finanzas,Mail Server
+web-66.perry.com,7.103.21.38,Ubuntu 22.04,2,IT,Mail Server
+db-19.anderson.biz,41.157.55.99,Windows Server 2022,2,Seguridad,Mail Server
+srv-81.shaw.net,22.240.208.42,CentOS 7,8,Finanzas,Web Server
+email-17.jones.com,16.108.226.46,Ubuntu 22.04,16,RRHH,Monitoring
+web-31.smith.biz,135.196.19.56,Ubuntu 22.04,8,RRHH,Monitoring
+db-88.navarro-rice.org,178.219.247.161,Debian 11,32,Operaciones,File Server
+lt-89.flores.com,5.12.3.154,Windows Server 2022,4,RRHH,Backup
+laptop-48.freeman.com,187.20.204.83,Windows Server 2022,2,Finanzas,File Server
+email-17.alvarez-church.info,40.205.181.181,Ubuntu 22.04,16,RRHH,Web Server
+db-00.sanchez.com,101.79.197.150,Windows Server 2022,16,IT,Web Server
+lt-32.hutchinson-krueger.biz,116.78.56.89,Ubuntu 22.04,32,Finanzas,File Server
+db-57.smith-jones.info,10.172.50.7,CentOS 7,32,RRHH,Monitoring
+laptop-89.miller.info,161.25.134.170,CentOS 7,32,Finanzas,Backup
+laptop-36.hill.biz,133.130.218.10,Windows Server 2022,2,Operaciones,Mail Server
+srv-06.wilkins.com,148.13.53.67,Windows Server 2022,8,RRHH,Database
+srv-71.powers-reed.info,114.68.96.204,Ubuntu 22.04,4,Seguridad,Mail Server
+laptop-75.ayala.org,165.65.58.83,Debian 11,8,Marketing,Web Server
+desktop-83.torres.info,59.142.198.186,Debian 11,2,IT,Mail Server
+web-92.burns.com,208.22.86.218,Ubuntu 22.04,16,Marketing,Monitoring
+lt-57.white.com,22.3.23.188,Windows Server 2019,4,Operaciones,Mail Server
+desktop-08.robinson-smith.biz,187.52.9.153,Windows Server 2019,16,IT,Monitoring
+desktop-23.mitchell.biz,83.99.237.33,Windows Server 2022,2,Marketing,File Server
+db-07.kennedy.biz,9.38.155.227,Windows Server 2019,8,RRHH,File Server
+lt-97.parker.com,222.83.145.49,Windows Server 2019,16,Seguridad,Backup
+laptop-76.parrish.com,2.120.119.152,Windows Server 2019,16,RRHH,Web Server
+web-53.smith.com,16.78.185.36,Windows Server 2022,8,RRHH,Web Server
+desktop-64.melton.com,18.47.218.157,CentOS 7,32,Seguridad,Monitoring
+email-42.johnson-anderson.biz,171.170.116.192,Ubuntu 22.04,4,Seguridad,Monitoring
+db-28.ford.com,43.65.116.225,Windows Server 2019,32,Operaciones,Backup
+web-89.rodriguez.com,63.213.168.236,Debian 11,8,IT,Web Server
+laptop-49.brown.com,26.126.112.107,CentOS 7,16,Operaciones,Mail Server
+db-41.watkins-harris.com,62.54.206.58,Ubuntu 22.04,8,Marketing,Monitoring
+email-14.barber.com,214.87.216.231,Debian 11,4,Marketing,Database
+email-28.freeman-jackson.com,167.139.234.159,Windows Server 2022,4,RRHH,Mail Server
+lt-97.weaver.org,120.186.119.236,CentOS 7,2,Finanzas,Monitoring
+srv-55.moore-herman.com,77.62.207.117,Debian 11,32,Finanzas,Web Server
+web-00.oconnell-simmons.info,138.94.164.26,Windows Server 2019,2,Operaciones,Web Server
+desktop-81.brooks.com,73.46.86.101,Debian 11,16,Seguridad,Web Server
+lt-08.morrison.org,125.165.226.58,CentOS 7,4,Operaciones,Database
+desktop-62.garcia-bush.net,67.82.182.9,Windows Server 2019,32,IT,Backup
+lt-06.pennington.com,30.237.17.57,Windows Server 2022,16,Seguridad,Backup
+email-95.ryan-henderson.com,175.202.199.100,Windows Server 2022,2,IT,Mail Server
+laptop-93.weaver.com,101.117.229.16,Windows Server 2019,4,RRHH,Database
+db-59.bowers.com,14.198.147.230,Windows Server 2019,8,Seguridad,Monitoring
+lt-02.richards-chavez.com,124.131.130.4,Ubuntu 22.04,8,IT,File Server
+email-84.pollard-grant.info,33.36.47.51,Debian 11,16,Operaciones,Database
+desktop-10.williams.com,202.36.211.139,CentOS 7,2,Marketing,Web Server
+desktop-11.moore.info,94.248.114.159,CentOS 7,8,Marketing,Mail Server
+email-62.nixon-shah.info,102.218.193.123,CentOS 7,32,RRHH,Monitoring
+web-38.fernandez-stephens.com,156.244.79.154,Ubuntu 22.04,16,RRHH,Monitoring
+email-03.rodriguez-meyers.com,98.237.187.167,Windows Server 2022,2,RRHH,Mail Server
+desktop-23.walters.com,117.171.60.51,Ubuntu 22.04,16,RRHH,Monitoring
+lt-12.cummings.com,165.95.114.20,CentOS 7,32,Operaciones,Monitoring
+email-23.zuniga.com,79.163.83.111,Windows Server 2019,8,IT,Monitoring
+srv-14.brown-schwartz.info,118.232.51.107,CentOS 7,32,Seguridad,Database
+laptop-53.shelton-gibson.biz,175.78.125.176,Windows Server 2022,8,RRHH,Web Server
+laptop-54.fowler-horne.com,192.131.59.180,Windows Server 2022,32,Operaciones,File Server
+email-46.ward.org,79.82.205.27,Debian 11,8,Finanzas,File Server
+srv-52.price.net,23.214.102.189,Windows Server 2022,32,Operaciones,Database
+db-81.diaz.biz,48.254.77.206,Ubuntu 22.04,8,Marketing,Database
+db-40.green.info,52.213.201.101,CentOS 7,32,RRHH,Backup
+desktop-94.dougherty.com,57.94.110.147,Windows Server 2022,16,Seguridad,Database
+email-08.carter.info,106.165.46.67,Windows Server 2022,2,RRHH,Database
+lt-19.rubio.net,174.206.78.218,Ubuntu 22.04,2,Finanzas,Web Server
+db-07.adams-lang.com,143.251.76.118,CentOS 7,16,Marketing,File Server
+db-93.simon.net,83.66.19.164,CentOS 7,8,Marketing,Mail Server
+laptop-16.rodriguez-king.com,67.117.109.216,Windows Server 2022,4,RRHH,Database
+db-52.jimenez-russo.net,216.101.124.172,Ubuntu 22.04,32,Seguridad,File Server
+laptop-85.barrett-sloan.com,115.74.27.89,Debian 11,32,RRHH,Monitoring
+laptop-15.coleman-west.biz,199.51.236.176,Ubuntu 22.04,4,Finanzas,Web Server
+srv-86.barrett-nelson.com,159.149.21.204,Ubuntu 22.04,32,Marketing,File Server
+laptop-21.benton-greene.net,137.62.169.97,Ubuntu 22.04,8,RRHH,Backup
+laptop-25.pineda-young.com,134.224.102.170,Windows Server 2019,2,Marketing,Mail Server
+db-03.floyd.net,52.22.65.253,CentOS 7,4,Seguridad,Web Server
+web-02.powers.net,169.198.153.34,Ubuntu 22.04,4,Seguridad,Mail Server
+desktop-84.huerta.org,199.108.92.190,Windows Server 2022,16,Finanzas,Database
+web-30.hoffman-ali.biz,15.101.118.13,Windows Server 2022,4,Marketing,Database
+db-69.simmons.org,39.253.73.8,Debian 11,8,Finanzas,Backup
+db-12.weber.info,106.227.123.15,Windows Server 2019,32,Finanzas,Web Server
+lt-45.jones.com,214.112.110.74,Windows Server 2022,4,Finanzas,Monitoring
+desktop-95.underwood.org,158.20.169.248,CentOS 7,2,IT,File Server
+laptop-32.garcia.com,166.195.189.121,Debian 11,4,Marketing,Database
+web-12.cantu.com,7.37.42.169,Windows Server 2019,4,Seguridad,Mail Server
+lt-14.griffin-lee.com,125.192.188.238,Debian 11,16,Operaciones,Database
+db-85.russell.com,45.98.57.4,Windows Server 2022,8,Seguridad,File Server
+lt-75.jackson-garcia.com,73.6.113.49,Ubuntu 22.04,2,RRHH,Backup
+laptop-33.kane.net,125.9.48.82,Debian 11,32,Operaciones,File Server
+laptop-23.williamson.com,50.68.127.190,Windows Server 2019,2,IT,Backup
+db-24.hill.com,122.222.142.93,Windows Server 2022,16,RRHH,Monitoring
+desktop-13.coleman.com,205.78.136.144,Windows Server 2019,4,RRHH,Web Server
+desktop-56.keith.com,2.173.124.251,Windows Server 2022,16,RRHH,Database
+laptop-48.rodriguez.info,28.184.160.74,Windows Server 2022,32,Finanzas,Web Server
+email-17.romero.org,160.2.199.215,Ubuntu 22.04,32,IT,Backup
+email-56.adams.com,21.198.186.214,Ubuntu 22.04,2,RRHH,File Server
+laptop-69.fischer.com,54.135.219.57,Ubuntu 22.04,4,Finanzas,Web Server
+web-05.rowe-vasquez.com,104.165.195.243,Ubuntu 22.04,4,Marketing,File Server
+email-24.may.com,183.145.60.218,CentOS 7,4,Marketing,Backup
+email-52.ortiz.com,198.217.184.18,Ubuntu 22.04,2,IT,Backup
+web-77.white.net,117.23.191.211,CentOS 7,2,Marketing,Mail Server
+web-11.roy.info,187.91.84.222,Windows Server 2022,32,Marketing,File Server
+laptop-17.ross.com,20.107.157.219,Ubuntu 22.04,4,Seguridad,Mail Server
+email-99.taylor-norris.info,98.98.42.78,Debian 11,4,RRHH,Web Server
+desktop-83.jackson.com,104.44.4.108,Windows Server 2019,8,RRHH,Web Server
+desktop-67.stevens.biz,109.166.74.98,Ubuntu 22.04,32,Seguridad,Web Server
+db-30.sims-walker.com,202.91.48.126,Ubuntu 22.04,4,Operaciones,Backup
+laptop-63.moore.com,186.250.6.18,CentOS 7,16,Operaciones,Mail Server
+laptop-45.torres-kelly.com,81.210.214.145,Ubuntu 22.04,4,Finanzas,Database
+lt-43.jones.com,188.188.29.160,Windows Server 2022,2,Seguridad,Database
+db-97.taylor-jones.com,151.212.242.102,Windows Server 2022,8,Marketing,Web Server
+srv-20.wang.com,69.65.141.13,CentOS 7,16,Marketing,Backup
+lt-35.wagner-dickerson.com,128.255.47.242,CentOS 7,8,IT,Backup
+desktop-29.parker.com,6.52.164.98,CentOS 7,2,Operaciones,Database
+email-16.nielsen-riley.biz,79.53.191.208,Ubuntu 22.04,32,Marketing,Monitoring
+db-73.wilson.com,66.152.166.73,Windows Server 2022,32,Finanzas,File Server
+email-26.briggs-cooley.info,49.53.42.168,Ubuntu 22.04,8,Marketing,Monitoring
+desktop-88.luna.com,161.255.232.106,Debian 11,4,IT,Web Server
+desktop-89.davis.org,5.154.239.26,Ubuntu 22.04,2,Finanzas,File Server
+web-75.johnson-griffith.com,144.252.111.53,Debian 11,8,IT,Mail Server
+laptop-96.butler.com,140.115.104.79,Ubuntu 22.04,8,Marketing,Mail Server
+email-64.holmes.com,96.188.252.155,Windows Server 2019,2,IT,Database
+web-96.davis.com,33.176.89.172,CentOS 7,32,Operaciones,Monitoring
+desktop-06.mullins-parks.info,142.217.221.179,Windows Server 2019,4,Finanzas,Web Server
+lt-24.harris.com,204.71.191.173,CentOS 7,2,Marketing,Database
+desktop-84.sanchez-walsh.com,201.45.168.170,Debian 11,2,Marketing,Monitoring
+lt-74.tucker-bradley.com,173.159.105.202,Windows Server 2022,8,Operaciones,Mail Server
+desktop-01.frank-alexander.com,181.11.2.146,Debian 11,32,Marketing,Mail Server
+laptop-11.bailey.com,16.236.178.54,Windows Server 2019,32,Seguridad,Web Server
+email-64.wright.com,171.138.124.28,CentOS 7,8,Operaciones,Web Server
+web-21.lopez-lopez.info,166.20.35.173,Debian 11,4,Finanzas,Mail Server
+lt-87.morris-downs.com,44.15.96.139,Ubuntu 22.04,4,Seguridad,Backup
+srv-36.barnes-andrade.com,190.239.38.93,CentOS 7,2,Finanzas,Backup
+srv-05.mcmillan.com,138.20.29.17,Windows Server 2022,16,Seguridad,Web Server
