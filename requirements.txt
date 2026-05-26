@@ -5,3 +5,6 @@ faker
 pytest
 mypy
 schedule
+fastapi
+uvicorn
+redis
